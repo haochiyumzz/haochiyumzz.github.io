@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<link rel="manifest" href="/manifest.webmanifest">
+<meta name="theme-color" content="#f3e7d6">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI 技术成长实验室</title>
+<link rel="icon" href="/icon-192.png" type="image/png">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="learning-ui.css">
+<link rel="stylesheet" href="warm-theme.css">
+<link rel="stylesheet" href="application.css">
+<link rel="stylesheet" href="web-ui.css">
+</head>
+<body>
+<div id="layout">
+  <aside id="sidebar">
+    <div class="brand">
+      <div class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M12 3l8 4.5v9L12 21l-8-4.5v-9L12 3z"/><path d="M12 12l8-4.5"/><path d="M12 12v9"/><path d="M12 12L4 7.5"/>
+        </svg>
+      </div>
+      <div class="brand-text">
+        <div class="brand-title">AI 技术成长实验室</div>
+        <div class="brand-sub">28 个专题 · 在线学习</div>
+      </div>
+    </div>
+
+    <a class="nav-home" href="#/" id="nav-home">仪表盘</a>
+
+    <nav id="side-stages" class="side-stages" aria-label="专题列表"></nav>
+
+    <div class="side-foot">
+      <div id="store-state">个人学习记录</div>
+      <div class="side-foot-dim">支持个人进度同步</div>
+    </div>
+  </aside>
+
+  <div id="scrim" hidden></div>
+
+  <main id="main">
+    <div class="topbar">
+      <button id="menu-btn" class="icon-btn" type="button" aria-label="打开专题列表">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+      <div class="topbar-title" id="topbar-title">AI 技术成长实验室</div>
+      <div class="topbar-right" id="topbar-right"><button type="button" id="sync-open" class="focus-open">同步</button><button type="button" id="focus-open" class="focus-open">◷ 专注学习</button><button type="button" id="focus-exit" class="focus-exit" hidden>退出专注</button></div>
+    </div>
+    <div id="view" class="view"></div>
+  </main>
+</div>
+
+<noscript>
+  <div style="padding:24px;color:#c9d1d9;background:#0d1117;font-family:sans-serif">
+    这个页面需要 JavaScript。请在浏览器设置里允许本页运行脚本后刷新。
+  </div>
+</noscript>
+
+<!-- 数据用 <script> 引入，避免 file:// 下 fetch 被 CORS 拦截 -->
+<script src="data/meta.js"></script>
+<script src="data/topic-01.js"></script>
+<script src="data/topic-02.js"></script>
+<script src="data/topic-03.js"></script>
+<script src="data/topic-04.js"></script>
+<script src="data/topic-05.js"></script>
+<script src="data/topic-06.js"></script>
+<script src="data/topic-07.js"></script>
+<script src="data/topic-08.js"></script>
+<script src="data/topic-09.js"></script>
+<script src="data/topic-10.js"></script>
+<script src="data/topic-11.js"></script>
+<script src="data/topic-12.js"></script>
+<script src="data/topic-13.js"></script>
+<script src="data/topic-14.js"></script>
+<script src="data/topic-15.js"></script>
+<script src="data/topic-16.js"></script>
+<!-- 分级练习补充题库：每个专题 简单 / 中等 / 困难 各 3 题（含答案、讲解、常见错误、验收标准） -->
+<script src="data/extra-python-core.js"></script>
+<script src="data/extra-numpy.js"></script>
+<script src="data/extra-pandas.js"></script>
+<script src="data/extra-debug-test.js"></script>
+<script src="data/extra-linux-git.js"></script>
+<script src="data/extra-project.js"></script>
+<script src="data/lesson-llm-rag.js"></script>
+<script src="data/lesson-agent.js"></script>
+<script src="data/lesson-backend.js"></script>
+<script src="data/lesson-ai-eng.js"></script>
+<script src="data/review.js"></script>
+<script src="application.js"></script>
+<script src="sync.js"></script>
+<script src="app.js"></script>
+<script src="web-ui.js"></script>
+<script src="learning-ui.js"></script>
+<script src="warm-theme.js"></script>
+</body>
+</html>
